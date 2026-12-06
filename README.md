@@ -20,7 +20,6 @@
 - .gitignore — исключения для Git
 
 ## Реализованные тесты для класса Burger:
-- test_burger_initialization - инициализация нового бургера
 - test_set_buns - установка булочки
 - test_add_ingredient - добавление ингредиента
 - test_remove_ingredient - удаление ингредиента
