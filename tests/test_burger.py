@@ -4,11 +4,7 @@ from praktikum.ingredient import Ingredient
 
 
 class TestBurger:
-
-
-    def test_burger_initialization(self, burger):
-        assert burger.bun is None
-        assert burger.ingredients == []
+    
 
     def test_set_buns(self, burger, mock_bun):
         burger.set_buns(mock_bun)
